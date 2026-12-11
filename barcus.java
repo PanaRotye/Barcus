@@ -2,7 +2,7 @@ import java.util.Scanner;
 public class barcus {
     public static void main(String[] args) {
         Scanner llegir = new Scanner(System.in);
-        String[][] mx = {{" ","a","b","c","d","e"},{"1","*","*","*","*","*"},{"2","*","*","*","*","*"},{"3","*","*","*","*","*"},{"4","*","*","*","*","*"},{"5","*","*","*","*","*"}};
+        String[][] mx = {{" ","A","B","C","D","E"},{"1","*","*","*","*","*"},{"2","*","*","*","*","*"},{"3","*","*","*","*","*"},{"4","*","*","*","*","*"},{"5","*","*","*","*","*"}};
         int xVaixellAC = (int)(Math.random()*5+1);
         int yVaixellA = (int)(Math.random()*5+1);
         int xVaixellB = (int)(Math.random()*5+1);
